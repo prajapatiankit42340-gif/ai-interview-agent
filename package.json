@@ -1,0 +1,22 @@
+{
+  "name": "ai-resume-interview-agent",
+  "version": "1.0.0",
+  "description": "Full-Stack AI Resume Interview Agent platform powered by React, Vite, Node.js, Express, MongoDB, and Google Gemini AI",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "node server/test-suite.js",
+    "generate-sample": "node server/generate-sample-resume.js"
+  },
+  "keywords": [
+    "ai",
+    "interview-agent",
+    "gemini",
+    "react",
+    "mongodb",
+    "resume-analysis"
+  ],
+  "author": "",
+  "license": "MIT"
+}
